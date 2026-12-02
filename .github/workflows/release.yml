@@ -1,0 +1,61 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dev tools (pytest, ruff)
+        run: pip install -r requirements-dev.txt
+
+      - name: Lint and test
+        run: |
+          ruff check .
+          pytest
+
+      - name: Tag matches sfscan.py version
+        run: |
+          v=$(python sfscan.py --version | awk '{print $2}')
+          if [ "v$v" != "$GITHUB_REF_NAME" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match sfscan.py version $v"; exit 1
+          fi
+
+      - name: Checksum
+        run: |
+          sha256sum sfscan.py > sfscan.py.sha256
+          cat sfscan.py.sha256
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sum=$(cut -d' ' -f1 sfscan.py.sha256)
+          cat > notes.md <<EOF
+          Run in Azure Cloud Shell:
+
+          \`\`\`bash
+          curl -sSL https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/sfscan.py | python3 -
+          \`\`\`
+
+          SHA256 of \`sfscan.py\`: \`${sum}\`
+
+          Verify: \`sha256sum -c sfscan.py.sha256\`
+          EOF
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" sfscan.py sfscan.py.sha256 --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" sfscan.py sfscan.py.sha256 \
+              --title "sfscan $GITHUB_REF_NAME" --notes-file notes.md
+          fi

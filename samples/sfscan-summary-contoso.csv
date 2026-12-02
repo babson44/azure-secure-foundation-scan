@@ -1,0 +1,65 @@
+﻿ScanDate,TenantId,Level,SubscriptionName,SubscriptionId,Category,Score,Critical,High,Medium,Low,Info,Resources
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Tenant,,,,55,52,99,129,115,23,845
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Category,,,Defender for Cloud coverage,38,33,18,58,5,13,845
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Category,,,Policy and governance,54,0,2,24,26,3,845
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Category,,,Network exposure,62,5,20,22,4,7,845
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Category,,,Resilience,56,0,48,12,5,0,845
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Category,,,Lifecycle and end of support,60,14,9,0,15,0,845
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Category,,,Cost waste and orphans,62,0,0,5,60,0,845
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Category,,,Identity and access,60,0,2,8,0,0,845
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Subscription,Contoso-Connectivity,0c0a0003-5b5c-4d1e-9f00-c0a000000003,,85,5,2,9,2,6,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Connectivity,0c0a0003-5b5c-4d1e-9f00-c0a000000003,Defender for Cloud coverage,38,,,,,,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Connectivity,0c0a0003-5b5c-4d1e-9f00-c0a000000003,Policy and governance,82,,,,,,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Connectivity,0c0a0003-5b5c-4d1e-9f00-c0a000000003,Network exposure,100,,,,,,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Connectivity,0c0a0003-5b5c-4d1e-9f00-c0a000000003,Resilience,100,,,,,,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Connectivity,0c0a0003-5b5c-4d1e-9f00-c0a000000003,Lifecycle and end of support,100,,,,,,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Connectivity,0c0a0003-5b5c-4d1e-9f00-c0a000000003,Cost waste and orphans,100,,,,,,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Connectivity,0c0a0003-5b5c-4d1e-9f00-c0a000000003,Identity and access,100,,,,,,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Subscription,Contoso-Dev-Test,0c0a0005-5b5c-4d1e-9f00-c0a000000005,,59,8,33,31,35,1,160
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Dev-Test,0c0a0005-5b5c-4d1e-9f00-c0a000000005,Defender for Cloud coverage,27,,,,,,160
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Dev-Test,0c0a0005-5b5c-4d1e-9f00-c0a000000005,Policy and governance,73,,,,,,160
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Dev-Test,0c0a0005-5b5c-4d1e-9f00-c0a000000005,Network exposure,64,,,,,,160
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Dev-Test,0c0a0005-5b5c-4d1e-9f00-c0a000000005,Resilience,71,,,,,,160
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Dev-Test,0c0a0005-5b5c-4d1e-9f00-c0a000000005,Lifecycle and end of support,65,,,,,,160
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Dev-Test,0c0a0005-5b5c-4d1e-9f00-c0a000000005,Cost waste and orphans,55,,,,,,160
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Dev-Test,0c0a0005-5b5c-4d1e-9f00-c0a000000005,Identity and access,70,,,,,,160
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Subscription,Contoso-Identity,0c0a0004-5b5c-4d1e-9f00-c0a000000004,,85,2,2,5,4,5,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Identity,0c0a0004-5b5c-4d1e-9f00-c0a000000004,Defender for Cloud coverage,46,,,,,,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Identity,0c0a0004-5b5c-4d1e-9f00-c0a000000004,Policy and governance,80,,,,,,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Identity,0c0a0004-5b5c-4d1e-9f00-c0a000000004,Network exposure,100,,,,,,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Identity,0c0a0004-5b5c-4d1e-9f00-c0a000000004,Resilience,98,,,,,,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Identity,0c0a0004-5b5c-4d1e-9f00-c0a000000004,Lifecycle and end of support,81,,,,,,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Identity,0c0a0004-5b5c-4d1e-9f00-c0a000000004,Cost waste and orphans,100,,,,,,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Identity,0c0a0004-5b5c-4d1e-9f00-c0a000000004,Identity and access,100,,,,,,54
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Subscription,Contoso-Legacy-DC,0c0a0007-5b5c-4d1e-9f00-c0a000000007,,50,20,27,30,27,2,135
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Legacy-DC,0c0a0007-5b5c-4d1e-9f00-c0a000000007,Defender for Cloud coverage,36,,,,,,135
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Legacy-DC,0c0a0007-5b5c-4d1e-9f00-c0a000000007,Policy and governance,65,,,,,,135
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Legacy-DC,0c0a0007-5b5c-4d1e-9f00-c0a000000007,Network exposure,54,,,,,,135
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Legacy-DC,0c0a0007-5b5c-4d1e-9f00-c0a000000007,Resilience,61,,,,,,135
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Legacy-DC,0c0a0007-5b5c-4d1e-9f00-c0a000000007,Lifecycle and end of support,32,,,,,,135
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Legacy-DC,0c0a0007-5b5c-4d1e-9f00-c0a000000007,Cost waste and orphans,73,,,,,,135
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Legacy-DC,0c0a0007-5b5c-4d1e-9f00-c0a000000007,Identity and access,57,,,,,,135
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Subscription,Contoso-Prod-Apps,0c0a0002-5b5c-4d1e-9f00-c0a000000002,,77,6,13,18,23,2,171
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Prod-Apps,0c0a0002-5b5c-4d1e-9f00-c0a000000002,Defender for Cloud coverage,52,,,,,,171
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Prod-Apps,0c0a0002-5b5c-4d1e-9f00-c0a000000002,Policy and governance,81,,,,,,171
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Prod-Apps,0c0a0002-5b5c-4d1e-9f00-c0a000000002,Network exposure,91,,,,,,171
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Prod-Apps,0c0a0002-5b5c-4d1e-9f00-c0a000000002,Resilience,68,,,,,,171
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Prod-Apps,0c0a0002-5b5c-4d1e-9f00-c0a000000002,Lifecycle and end of support,79,,,,,,171
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Prod-Apps,0c0a0002-5b5c-4d1e-9f00-c0a000000002,Cost waste and orphans,91,,,,,,171
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Prod-Apps,0c0a0002-5b5c-4d1e-9f00-c0a000000002,Identity and access,91,,,,,,171
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Subscription,Contoso-Prod-Core,0c0a0001-5b5c-4d1e-9f00-c0a000000001,,83,5,7,9,2,3,205
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Prod-Core,0c0a0001-5b5c-4d1e-9f00-c0a000000001,Defender for Cloud coverage,58,,,,,,205
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Prod-Core,0c0a0001-5b5c-4d1e-9f00-c0a000000001,Policy and governance,84,,,,,,205
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Prod-Core,0c0a0001-5b5c-4d1e-9f00-c0a000000001,Network exposure,99,,,,,,205
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Prod-Core,0c0a0001-5b5c-4d1e-9f00-c0a000000001,Resilience,74,,,,,,205
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Prod-Core,0c0a0001-5b5c-4d1e-9f00-c0a000000001,Lifecycle and end of support,85,,,,,,205
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Prod-Core,0c0a0001-5b5c-4d1e-9f00-c0a000000001,Cost waste and orphans,97,,,,,,205
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Prod-Core,0c0a0001-5b5c-4d1e-9f00-c0a000000001,Identity and access,100,,,,,,205
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,Subscription,Contoso-Sandbox,0c0a0006-5b5c-4d1e-9f00-c0a000000006,,64,6,15,21,22,4,66
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Sandbox,0c0a0006-5b5c-4d1e-9f00-c0a000000006,Defender for Cloud coverage,29,,,,,,66
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Sandbox,0c0a0006-5b5c-4d1e-9f00-c0a000000006,Policy and governance,53,,,,,,66
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Sandbox,0c0a0006-5b5c-4d1e-9f00-c0a000000006,Network exposure,65,,,,,,66
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Sandbox,0c0a0006-5b5c-4d1e-9f00-c0a000000006,Resilience,72,,,,,,66
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Sandbox,0c0a0006-5b5c-4d1e-9f00-c0a000000006,Lifecycle and end of support,97,,,,,,66
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Sandbox,0c0a0006-5b5c-4d1e-9f00-c0a000000006,Cost waste and orphans,80,,,,,,66
+2026-12-05T09:30:00-05:00,c0ffee00-1234-4abc-9def-00000000c0de,SubscriptionCategory,Contoso-Sandbox,0c0a0006-5b5c-4d1e-9f00-c0a000000006,Identity and access,100,,,,,,66

@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Install dev tools (pytest, ruff)
+        run: pip install -r requirements-dev.txt
+
+      - name: Lint (ruff)
+        run: ruff check .
+
+      - name: Read-only guard
+        run: pytest tests/test_readonly_guard.py
+
+      - name: Tests
+        run: pytest
+
+      - name: CHECKS.md matches the registry
+        run: python tools/gen_checks_md.py --check
+
+      - name: Build sample report
+        run: python tools/build_samples.py
+
+      - name: Upload sample report
+        if: matrix.python == '3.12'
+        uses: actions/upload-artifact@v4
+        with:
+          name: samples
+          path: samples/

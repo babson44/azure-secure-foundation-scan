@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+out/
+sfscan-*.html
+sfscan-*.csv
+sfscan-*.json
+sfscan-*.zip
+!samples/*
+

@@ -1,0 +1,4 @@
+# Development and CI only. sfscan.py itself uses the Python standard library.
+pytest>=7.0
+ruff>=0.4
+
